@@ -1,0 +1,19 @@
+payload:
+  - DOMAIN-KEYWORD,wechat
+  - DOMAIN-KEYWORD,weixin
+  - DOMAIN-SUFFIX,qlogo.cn
+  - DOMAIN-SUFFIX,qpic.cn
+  - DOMAIN-SUFFIX,scdsjzx.com
+  - DOMAIN-SUFFIX,servicewechat.com
+  - DOMAIN-SUFFIX,wechat.com
+  - DOMAIN-SUFFIX,wechatapp.com
+  - DOMAIN-SUFFIX,wechatpay.cn
+  - DOMAIN-SUFFIX,weixinconf.qq.com
+  - DOMAIN-SUFFIX,wx.qq.com
+  - DOMAIN-SUFFIX,wxs.qq.com
+  - DOMAIN-SUFFIX,xdow.net
+  - IP-CIDR,120.232.51.42/16
+  - IP-CIDR,129.206.106.198/16
+  - IP-CIDR,129.226.106.198/20
+  - IP-CIDR,202.108.22.5/18
+  - IP-CIDR,43.129.255.38/18

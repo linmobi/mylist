@@ -1,0 +1,4 @@
+payload:
+  - DOMAIN-KEYWORD,bitcomet
+  - DOMAIN-KEYWORD,libtorrent
+  - DOMAIN-SUFFIX,bitcomet.com
